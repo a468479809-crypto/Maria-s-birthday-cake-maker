@@ -1,0 +1,6 @@
+{
+  "name": "Maria的生日蛋糕工厂",
+  "description": "一个为Maria精心制作的生日蛋糕礼物揭秘小游戏",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
